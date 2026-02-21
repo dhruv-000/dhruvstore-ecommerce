@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Sora:wght@500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --bg: #f5f7fb;
+  --surface: #ffffff;
+  --surface-soft: #eef3f9;
+  --text: #0f172a;
+  --muted: #475569;
+  --line: #d8e3f2;
+  --accent: #0ea5a4;
+  --accent-strong: #0f766e;
+}
+
+.dark {
+  color-scheme: dark;
+  --bg: #0b1220;
+  --surface: #111b2e;
+  --surface-soft: #17243b;
+  --text: #e2e8f0;
+  --muted: #93a5be;
+  --line: #273750;
+  --accent: #22d3ee;
+  --accent-strong: #06b6d4;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'Manrope', sans-serif;
+  transition: background-color 250ms ease, color 250ms ease;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: rgba(34, 211, 238, 0.35);
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.76);
+  border: 1px solid rgba(216, 227, 242, 0.8);
+  backdrop-filter: blur(14px);
+}
+
+.dark .glass-panel {
+  background: rgba(17, 27, 46, 0.78);
+  border: 1px solid rgba(39, 55, 80, 0.8);
+}
+
+.surface-panel {
+  background: var(--surface);
+  border: 1px solid var(--line);
+}
